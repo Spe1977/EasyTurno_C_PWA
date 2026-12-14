@@ -72,7 +72,7 @@
     "jest-environment-jsdom": "^30.5.2",
     "jest-preset-angular": "^17.0.3",
     "lint-staged": "^17.6.1",
-    "postcss": "^8.5.33",
+    "postcss": "^8.5.34",
     "prettier": "^3.10.1",
     "prettier-plugin-tailwindcss": "^0.8.1",
     "tailwindcss": "^4.3.5",
